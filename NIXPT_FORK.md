@@ -38,6 +38,10 @@ tag**, not `nixpt-oracle`. Tags are cut at the exact tree a result was measured 
 | tag | upstream base |
 |---|---|
 | `oracle-b9935` | `f2d1c2f` (tag `b9935`) |
+| `nixpt-oracle-b10575-eb35c5a` | tag `b10575` (zorro's vendored fattn pin, `docs/GGML_FATTN.md`) |
+| `nixpt-oracle-b12361-ecede81` | tag `b12361` (patch series + this doc) |
+| `nixpt-oracle-b12361-8b51aad` | tag `b12361` (+ ggml-yantra, nixpt/yantra#211) |
+| `nixpt-oracle-b13235-*` | tag `b13235` (2026-12-13 rebase; quantize COPY-mode patch re-applied over upstream's const `default_type`) |
 
 Cut a new tag whenever a result is published off a newer base.
 
