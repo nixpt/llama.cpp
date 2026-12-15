@@ -42,6 +42,7 @@ tag**, not `nixpt-oracle`. Tags are cut at the exact tree a result was measured 
 | `nixpt-oracle-b12361-ecede81` | tag `b12361` (patch series + this doc) |
 | `nixpt-oracle-b12361-8b51aad` | tag `b12361` (+ ggml-yantra, nixpt/yantra#211) |
 | `nixpt-oracle-b13235-*` | tag `b13235` (2026-12-13 rebase; quantize COPY-mode patch re-applied over upstream's const `default_type`) |
+| `nixpt-oracle-1c67757-*` | upstream `1c67757` (2026-12-15 rebase, vega s598: the commit the runpod kit builds; upstream tags are semver now and `1c67757` has none; adds the qwen4exp model code the b13235 base lacks) |
 
 Cut a new tag whenever a result is published off a newer base.
 
