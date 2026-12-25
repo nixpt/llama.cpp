@@ -112,7 +112,7 @@
 		"bits-ui": "2.18.1",
 		"clsx": "2.1.1",
 		"dexie": "4.4.3",
-		"dompurify": "3.4.17",
+		"dompurify": "3.5.0",
 		"eslint": "10.14.0",
 		"eslint-config-prettier": "10.1.8",
 		"eslint-plugin-perfectionist": "5.13.0",
@@ -155,7 +155,7 @@
 		"unist-util-visit": "5.1.0",
 		"uuid": "13.0.2",
 		"vaul-svelte": "1.0.0-next.7",
-		"vite": "8.3.6",
+		"vite": "8.4.6",
 		"vite-plugin-devtools-json": "1.1.2",
 		"vitest": "4.1.12",
 		"vitest-browser-svelte": "2.1.1"
